@@ -1,3 +1,7 @@
-// run `node index.js` in the terminal
+// Create a list which contains 5 different fruits.
+// After that do the following below
+// Show   the complete list on the console
+// Show ONLY the first fruit
+// Show ONLY the last fruit
 
-console.log(`Hello Node.js v${process.versions.node}!`);
+// Create a list with 6 whole numbers
