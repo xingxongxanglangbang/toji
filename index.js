@@ -5,3 +5,7 @@
 // Show ONLY the last fruit
 
 // Create a list with 6 whole numbers
+
+//Continue
+//encerrar laço de repetição[infinita?] = (Ctrl C)
+//terminal[abrir] = (Ctrl aspas)
